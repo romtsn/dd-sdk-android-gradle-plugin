@@ -1982,8 +1982,8 @@ internal class DdAndroidGradlePluginFunctionalTest {
             }
         """.trimIndent()
 
-        private const val LATEST_GRADLE_VERSION = "9.8.2"
-        private const val LATEST_AGP_VERSION = "9.4.1"
+        private const val LATEST_GRADLE_VERSION = "9.9.2"
+        private const val LATEST_AGP_VERSION = "9.5.2"
 
         val LATEST_VERSIONS_TEST_CONFIGURATION = BuildVersionConfig(
             agpVersion = LATEST_AGP_VERSION,
